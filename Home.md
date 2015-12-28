@@ -16,4 +16,4 @@ Note:
 
 to help see : [TRANSLATE](/dupoxy/go-tour-fr/blob/master/TRANSLATE)
 
-thanks to [Contributors](dupoxy/go-tour-fr/graphs/contributors?type=a).
+thanks to [Contributors](https://github.com/dupoxy/go-tour-fr/graphs/contributors?type=a).
